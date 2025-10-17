@@ -1,0 +1,206 @@
+:root {
+    --netflix-red: #E50914;
+}
+
+html,
+body {
+    height: 100%;
+    background-color: #000;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* 🔥 Top curved gradient like Netflix */
+.top-border {
+    position: relative;
+    width: 100%;
+    height: 10px;
+    background: radial-gradient(ellipse at bottom, #e50914 0%, #a000ff 40%, #000000 85%);
+    box-shadow: 0 15px 40px rgba(163, 0, 255, 0.4);
+    border-top-left-radius: 100%;
+    border-top-right-radius: 100%;
+}
+
+/* Hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Section styling */
+section {
+    background-color: black;
+    color: white;
+    overflow-x: hidden;
+    padding: 60px 5%;
+}
+
+/* Trending section title */
+h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+/* Scrollable area */
+.scroll-container {
+    display: flex;
+    gap: 30px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 10px 0;
+    scrollbar-width: none;
+}
+
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Cards */
+.card {
+    position: relative;
+    flex-shrink: 0;
+    width: 220px;
+    transition: transform 0.3s ease;
+}
+
+.card img {
+    border-radius: 0.5rem;
+    width: 100%;
+    height: auto;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.7);
+}
+
+.card:hover {
+    transform: scale(1.1);
+    z-index: 10;
+}
+
+/* Number style */
+.number {
+    position: absolute;
+    bottom: 95px;
+    left: 50px;
+    font-size: 7rem;
+    font-weight: 900;
+    color: black;
+    text-shadow: 6px 6px 15px rgba(0, 0, 0, 0.9);
+    -webkit-text-stroke: 3px black;
+    line-height: 1;
+}
+
+/* Scroll buttons */
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 30;
+    transition: background 0.3s ease;
+}
+
+.scroll-btn:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+#scrollLeft {
+    left: 0;
+}
+
+#scrollRight {
+    right: 0;
+}
+
+.card-number-outline {
+    color: #000;
+    font-weight: 900;
+    -webkit-text-stroke: 1px #fff;
+    background: none;
+    font-size: 6rem;
+    left: -2.5rem;
+    bottom: 1rem;
+    position: absolute;
+    z-index: 20;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.trending-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.trending-card:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 8px 32px 0 rgba(229, 9, 20, 0.25), 0 1.5px 8px 0 rgba(0, 0, 0, 0.15);
+    z-index: 3;
+}
+
+.custom-input {
+    border: 1px solid #333;
+    background-color: #000;
+    color: #fff;
+    padding: 12px 15px;
+    font-size: 20px;
+    width: 400px;
+}
+
+.custom-button {
+    background-color: #e50914;
+    padding: 12px 26px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.custom-select {
+    border: 1px solid #333;
+    background-color: #000;
+    color: #fff;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.custom-link {
+    font-size: 13px;
+    color: #808080;
+}
+
+.custom-text {
+    font-size: 20px;
+    /* Heading text ko chhota karke 20px kiya */
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.netflix-red {
+    color: #e50914;
+}
+
+.bg-netflix-red {
+    background-color: #e50914;
+}
+
+.input-bg {
+    background-color: rgba(22, 22, 22, 0.7);
+    border: 1px solid rgba(128, 128, 128, 0.7);
+}
